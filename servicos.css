@@ -1,0 +1,142 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #F6F1FA;
+    min-height: 100vh;
+    height: 100hv;
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+header{
+    background-color: #dcc4ec;
+    color: rgb(0, 0, 0);
+    text-align: start;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.logo{
+    display:flex;
+    flex-direction: column;
+}
+
+.logo h1{
+    margin: 0;
+}
+
+.logo h1,
+.hero-conteudo h2{
+    font-family: "Bodoni Moda", serif;
+}
+
+.logo span{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 12px;
+}
+
+.hero{
+    width: 90%;
+    min-height: 400px;
+    background-image: linear-gradient(to right, rgb(245, 236, 247) 15%, transparent 100%), url(otorrino.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    gap:15px;
+    padding:10px;
+    margin: 30px;
+}
+
+.navegador{
+    background-color: #c9b3d8;
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 25px;
+    width: 120%;
+}
+
+.navegador a{
+    display: flex;
+    align-items: center;
+    padding: 10px 35px;
+    height: 100%;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    backdrop-filter: blur(500px);
+    transition: all 0.5s ease;
+}
+
+.navegador a:hover{
+    background-color: #c4a5d8;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.especialidades{
+    padding: 50px;
+}
+
+.service{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card{
+    width: 250px;
+    padding: 20px;
+    border-radius: 30px;
+    background-color: #c9b3d8;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    background-color:#d7baeb ;
+}
+
+.card h3{
+    color: black;
+    transition: color 0.5s ease;
+}
+
+.card:hover h3{
+    color: rgb(126, 77, 141);
+}
+
+@media (max-width:768px){
+
+    header{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navegador{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card{
+        width: 90%;
+    }
+}
